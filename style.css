@@ -14,3 +14,6 @@ a { color: var(--link); }
 .mail { font-size: 1.1rem; font-weight: 600; }
 hr { border: 0; border-top: 1px solid var(--line); margin: 48px 0; }
 ul { padding-left: 1.3em; }
+.langs { display: flex; flex-wrap: wrap; gap: 6px 14px; font-size: .95rem; margin: 8px 0 0; padding: 10px 0; border-bottom: 1px solid var(--line); }
+.note { color: var(--muted); font-size: .9rem; border-left: 3px solid var(--line); padding-left: 10px; }
+section { scroll-margin-top: 12px; }
